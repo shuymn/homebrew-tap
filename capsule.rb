@@ -1,24 +1,24 @@
 class Capsule < Formula
   desc 'Daemon-backed Rust prompt engine for zsh with async updates and hot-reloadable modules.'
-  version '1.2.0'
+  version '1.3.1'
   homepage 'https://github.com/shuymn/capsule'
   license 'MIT'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/shuymn/capsule/releases/download/v1.2.0/capsule-v1.2.0-darwin-arm64.tar.gz.sha256'
-      sha256 '6908d72be20a055a6bd19a9c559d7a345518a2747f2fe60a8400a960235ac703'
+      url 'https://github.com/shuymn/capsule/releases/download/v1.3.1/capsule-v1.3.1-darwin-arm64.tar.gz.sha256'
+      sha256 '273b21353c8ec6c58ef757ccae67acd8e8ce60dc9645a520aaea2ece78af4b8d'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/shuymn/capsule/releases/download/v1.2.0/capsule-v1.2.0-linux-arm64.tar.gz.sha256'
-      sha256 'b9c603b216376507889dbb04f05db26206552462f1ccb03fa687b64251c22b15'
+      url 'https://github.com/shuymn/capsule/releases/download/v1.3.1/capsule-v1.3.1-linux-arm64.tar.gz.sha256'
+      sha256 '80f0f0fb82378b955dc4fe94710ffd7879cb80058089a45590d2ee122ef40974'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/shuymn/capsule/releases/download/v1.2.0/capsule-v1.2.0-linux-amd64.tar.gz.sha256'
-      sha256 '53336854bb1722a00a564453e964fc876e0f68a80e80f4b82fd6638abf938734'
+      url 'https://github.com/shuymn/capsule/releases/download/v1.3.1/capsule-v1.3.1-linux-amd64.tar.gz.sha256'
+      sha256 'f71b2d1425e93fff8152a052a5e9a291d48bec851e6961e6bbe14e877594db49'
     end
   end
 
